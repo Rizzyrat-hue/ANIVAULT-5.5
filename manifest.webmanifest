@@ -1,0 +1,22 @@
+
+
+```json
+{
+  "name": "Anime Vault",
+  "short_name": "Vault",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#0e0b1f",
+  "theme_color": "#0e0b1f",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
+```
+
+<slot id="slot_1" name="study-toolbar-bottom"><next-action>Explain what this file is used for</next-action><next-action>Show me how to link this to an HTML file</next-action></slot>
