@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Anime Vault 5.5</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg">
+<meta name="theme-color" content="#0e0b1f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="rail">
+ <div class="mark">ANIVAULT</div>
+ <button data-act="view" data-view="discover">Discover</button>
+ <button data-act="view" data-view="library">Library</button>
+ <button data-act="view" data-view="tiers">Tiers</button>
+ <button data-act="view" data-view="stats">Stats</button>
+ <button data-act="view" data-view="me">Me</button>
+</nav>
+<header class="top">
+ <b>ANIVAULT</b>
+ <span><a href="settings.html">Settings</a><button id="themeBtn" data-act="theme" aria-label="Toggle light and dark">☾</button></span>
+</header>
+<main id="view"></main>
+<div id="veil" data-act="close"></div>
+<aside id="sheet" aria-label="Anime details"></aside>
+<div id="toast"></div>
+<script src="common.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
