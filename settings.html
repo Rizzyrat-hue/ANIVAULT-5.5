@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Settings - Anime Vault</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="settings">
+ <h1 class="big">Settings</h1>
+ <section class="panel"><h2>Look</h2>
+  <select id="theme"><option value="dark">Dark</option><option value="light">Light</option><option value="amoled">AMOLED black</option></select>
+  <div class="swatches" id="swatches"></div>
+ </section>
+ <section class="panel"><h2>Server</h2>
+  <p class="mute">Where your accounts and catalog live. Leave this blank when the app is served by your own server.</p>
+  <input id="apiUrl" placeholder="https://vault.example.com">
+ </section>
+ <section class="panel"><h2>Your data</h2>
+  <div class="actions"><button id="exportBtn">Export backup</button>
+  <label class="import-label">Import backup<input id="importFile" type="file" accept=".json"></label>
+  <button id="restoreBtn" class="ghost">Restore today's auto-backup</button>
+  <button id="clearBtn" class="ghost danger">Clear vault</button></div>
+  <p class="mute" style="margin-top:12px">Anime Vault saves an automatic backup once a day. Your vault lives in this browser only.</p>
+ </section>
+ <a href="index.html">← Back to your vault</a>
+</main>
+<script src="common.js"></script>
+<script src="settings.js"></script>
+</body>
+</html>
