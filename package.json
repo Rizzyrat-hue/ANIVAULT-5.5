@@ -1,0 +1,1 @@
+{"name":"anime-vault","version":"5.5.0","private":true,"scripts":{"start":"node server.js","test":"node test.js"},"engines":{"node":">=18"}}
